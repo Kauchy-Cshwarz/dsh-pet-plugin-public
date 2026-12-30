@@ -13,7 +13,7 @@
 | 渲染清单覆盖 | 内部 `check-coverage.mjs` | 482 条清单；实际加载 471 条全部覆盖；`missingLoadedPaths: []`；`packs/web` PNG=0 |
 | 真实窗口页渲染 | 内部无头 Edge + CDP；真实 `window/pet.html`、`runtime/pet-core.js`、whale figure、kit/rig WebGL | 11/11 断言通过；WebGL `gl=true, lost=false`；0 PNG 请求；0 失败请求；0 console error |
 | 动作变化 | 真实 SSE `do` cue → `runtime/pet-core.js` 队列 → `body` | `jump` 进入真实 `core-actq-start`，截图时 `mode=air`；`wave` 进入真实队列，`pulse=wave`；像素差分别为 13.3% / 5.5% |
-| 干净目录复测 | 把 `export` 复制到全新的 `clean-test` 后跑 `npm run smoke` + 启动 `demo/render-server.mjs`；另复制到 `clean-verify` 跑真实窗口页渲染 | 88 个文件、1.47 MB；smoke 退出 0；`/`、`/pets/pet.html`、清单、figure.js 均 HTTP 200；渲染 11/11 断言通过（6.96s） |
+| 干净目录复测 | 把 `export` 复制到全新的 `clean-test` 后跑 `npm run smoke` + 启动 `demo/render-server.mjs`；另复制到 `clean-verify` 跑真实窗口页渲染 | 88 个文件、1.48 MB；smoke 退出 0；`/`、`/pets/pet.html`、清单、figure.js 均 HTTP 200；渲染 11/11 断言通过（6.96s） |
 | 隐私/称呼扫描 | 对公开副本全部文本文件扫描旧称呼、本机路径、账号、密钥 | 旧称呼/本机路径/账号除 GitHub 仓库 URL 外为 0；未发现 key/cookie/`.env`/聊天记录/记忆卡数据 |
 
 ## 1. 记忆模块冒烟
@@ -87,7 +87,7 @@ node demo/render-server.mjs
 # GET /pets/web/whale/figure.js           → 200
 ```
 
-干净副本共 88 个文件、1.47 MB。它不含 `orig-textures`、`render-test`、审计隔离区或任何私人数据。复制后 `packs/web` 内 PNG=0（只有 `window/tray.png` 中立托盘图标）。
+干净副本共 88 个文件、1.48 MB。它不含 `orig-textures`、`render-test`、审计隔离区或任何私人数据。复制后 `packs/web` 内 PNG=0（只有 `window/tray.png` 中立托盘图标）。
 
 另外把最终 `export` 复制到 `clean-verify`，并从审计工作区复制只读的 CDP 驱动脚本，实际复跑了真实窗口页：**11/11 断言通过、6.96s、0 PNG 请求、0 失败请求、0 console error**。这证明渲染不依赖 `orig-textures` 或原项目目录。
 
