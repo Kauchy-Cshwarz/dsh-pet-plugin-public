@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>dsh-pet</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    overflow: hidden; background: transparent; user-select: none;
+    font: 13px/1.5 "Microsoft YaHei", system-ui, sans-serif;
+  }
+  #stage { position: fixed; inset: 0; }
+
+  /* 气泡 */
+  #bubble {
+    position: absolute; transform: translate(-50%, -100%);
+    /* max-content：宽度只由内容决定，不会被"左边到屏幕右缘的剩余空间"挤成一条竖线 */
+    width: max-content; max-width: 300px; padding: 9px 13px; border-radius: 14px;
+    background: #fff; color: #1b1b1f;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .16);
+    white-space: pre-wrap; word-break: break-word;
+    opacity: 0; transition: opacity .2s ease; pointer-events: none;
+  }
+  #bubble::after {
+    content: ''; position: absolute; left: 50%; bottom: -5px;
+    width: 11px; height: 11px; background: #fff; border-radius: 2px;
+    transform: translateX(-50%) rotate(45deg);
+  }
+
+  /* 思维小字：贴在气泡上方，灰、小、不挡鼠标 */
+  #think {
+    position: absolute; transform: translate(-50%, -100%);
+    width: max-content; max-width: 240px; padding: 4px 9px; border-radius: 10px;
+    background: rgba(255, 255, 255, .86); color: #74747d; font-size: 11px; line-height: 1.45;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .1);
+    white-space: pre-wrap; word-break: break-word;
+    opacity: 0; transition: opacity .25s ease; pointer-events: none;
+  }
+  #think::after {
+    content: ''; position: absolute; left: 50%; bottom: -4px;
+    width: 8px; height: 8px; background: rgba(255, 255, 255, .86); border-radius: 2px;
+    transform: translateX(-50%) rotate(45deg);
+  }
+
+  /* 悬停按钮：竖着贴在她右侧 */
+  #hover {
+    position: absolute; display: flex; flex-direction: column; gap: 6px;
+    opacity: 0; transition: opacity .15s ease; pointer-events: none;
+  }
+  #hover.show { opacity: 1; pointer-events: auto; }
+  #hover button {
+    width: 32px; height: 32px; padding: 0; border: none; border-radius: 50%;
+    background: rgba(255, 255, 255, .96); box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+    cursor: pointer; display: grid; place-items: center;
+  }
+  #hover button:hover { background: #eef0ff; }
+  #hover svg { width: 18px; height: 18px; }
+
+  /* 右键菜单 */
+  #menu {
+    position: absolute; display: none; min-width: 172px; padding: 8px;
+    border-radius: 14px; background: #fff; box-shadow: 0 10px 30px rgba(0, 0, 0, .22);
+  }
+  #menu.open { display: block }
+  #menu .head {
+    display: flex; align-items: center; gap: 8px;
+    padding: 4px 6px 10px; margin-bottom: 8px; border-bottom: 1px solid #ececf1;
+  }
+  #menu .head .name { font-weight: 600; color: #1b1b1f; }
+  #menu .head .quit {
+    margin-left: auto; padding: 2px 6px; border: none; background: none;
+    color: #8c8c93; font-size: 12px; cursor: pointer;
+  }
+  #menu .head .quit:hover { color: #d64545 }
+  #menu .grid { display: flex; gap: 8px; }
+  #menu .tile {
+    width: 54px; height: 54px; padding: 0; border: none; border-radius: 12px;
+    background: #f4f4f7; color: #4a4a55; font-size: 10px; cursor: pointer;
+    display: grid; place-items: center; align-content: center; gap: 2px;
+  }
+  #menu .tile:hover { background: #e8e9f2 }
+  #menu .tile svg { width: 20px; height: 20px; }
+
+  /* 聊天输入 */
+  #chat {
+    position: absolute; display: none; width: 320px; padding: 8px;
+    border-radius: 14px; background: #fff; box-shadow: 0 10px 30px rgba(0, 0, 0, .22);
+    transform: translateX(-50%);
+  }
+  #chat.open { display: flex; gap: 6px; align-items: center }
+  #chat input {
+    flex: 1; min-width: 0; border: none; outline: none;
+    font: inherit; color: #1b1b1f; background: transparent;
+  }
+  #chat button {
+    border: none; border-radius: 9px; background: #4d6bfe; color: #fff;
+    padding: 6px 12px; font: inherit; cursor: pointer;
+  }
+  #chat button:disabled { opacity: .5; cursor: default }
+</style>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="think"></div>
+  <div id="bubble"></div>
+  <div id="hover"></div>
+  <div id="menu"></div>
+  <div id="chat">
+    <input id="chatInput" placeholder="跟她说点什么…" maxlength="500">
+    <button id="chatSend">发送</button>
+  </div>
+  <script type="module" src="pet.js"></script>
+</body>
+</html>

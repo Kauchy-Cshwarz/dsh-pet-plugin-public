@@ -1,0 +1,9 @@
+node_modules/
+_scratch/
+_work/
+workspace/
+*.log
+window/capture.png
+window/control.txt
+window/rects.json
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whale desktop pet",
+    "description": "Keeps a whale from Coopanion in a corner of the page: it reacts to the agent's thinking, speaking and tool calls, and can be told to talk through pet_say / pet_act. The figure and its motions come from a Coopanion figure pack and render inside the DSH page rather than in a separate window."
+  }
+}

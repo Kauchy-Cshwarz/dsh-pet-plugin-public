@@ -1,0 +1,8 @@
+{
+  "name": "dsh-pet-window",
+  "version": "0.1.0",
+  "private": true,
+  "description": "承载桌宠的透明置顶窗口（由 DSH 的 dsh-pet 插件拉起）",
+  "main": "main.cjs",
+  "type": "module"
+}

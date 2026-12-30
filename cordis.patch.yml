@@ -1,0 +1,47 @@
+# DSH 插件装载配置：把这个目录作为 bundle 装进 DSH 后，Loader 会插入下面这行插件。
+# 公开副本只保留可公开运行的核心配置；本机路径、个人工作区、私人仓库/群已移除。
+- insert:
+    - id: dsh-pet
+      name: '@local/dsh-pet'
+      config:
+        # 形象包目录（相对本插件目录）。贴图已替换为程序生成的纯色占位纹理。
+        assetsDir: './packs/web'
+        pack: whale
+        scheme: deepseek
+        # 公开副本默认不拉起 Electron 窗口，方便没有 Electron/没有桌面的环境先跑通。
+        # 要真实桌面窗口：把 desktopWindow 改成 true，并把 electronPath 指向本机 electron。
+        desktopWindow: false
+        fullscreenStage: true
+        petHeight: 135
+        roam: free
+        windowWidth: 260
+        windowHeight: 300
+        windowX:
+        windowY:
+        fps: 60
+        idleFps: 30
+        autoIdleDelayMs: 15000
+        soundVolume: 0.55
+        react: true
+        # 动作/表情/编舞模块默认全开；排障时可把 body 设为 false（会连带停掉
+        # expression/action/choreo），窗口与对话剥离逻辑保留。
+        modules:
+          body: true
+          expression: true
+          action: true
+          choreo: true
+        promptMode: compose
+        # 公开副本不默认调用本机小模型、B站/联网/GitHub 群等外部服务；
+        # 需要时在下面填自己的路径/仓库，不要沿用个人配置。
+        touchModel: false
+        touchUser: '主人'
+        folderRoot: './workspace'
+        webTools:
+          search: false
+          fetch: false
+        biliText:
+          enabled: false
+        githubChat:
+          repo: ''
+          issue: 0
+          wakePollMs: 0

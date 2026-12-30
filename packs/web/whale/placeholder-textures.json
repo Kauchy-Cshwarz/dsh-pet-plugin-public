@@ -1,0 +1,2416 @@
+{
+  "note": "Solid-colour stand-in textures. width/height were read from the original PNG headers before the originals were removed; no pixels, alpha or contours are included. Paths are relative to this pack directory. Every original PNG path is listed (a superset of the paths figure.js loads).",
+  "generatedFor": "whale",
+  "entries": [
+    {
+      "path": "feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "outfits/cape/arm_far.png",
+      "width": 126,
+      "height": 140
+    },
+    {
+      "path": "outfits/cape/arm_far_end_front.png",
+      "width": 75,
+      "height": 77
+    },
+    {
+      "path": "outfits/cape/arm_near.png",
+      "width": 124,
+      "height": 161
+    },
+    {
+      "path": "outfits/cape/cloak.png",
+      "width": 363,
+      "height": 249
+    },
+    {
+      "path": "outfits/cape/cloak_shoulder_cover.png",
+      "width": 108,
+      "height": 64
+    },
+    {
+      "path": "outfits/cape/hood_back.png",
+      "width": 454,
+      "height": 394
+    },
+    {
+      "path": "outfits/cape/hood_fin_far.png",
+      "width": 81,
+      "height": 104
+    },
+    {
+      "path": "outfits/cape/hood_fin_near.png",
+      "width": 161,
+      "height": 127
+    },
+    {
+      "path": "outfits/cape/hood_front.png",
+      "width": 479,
+      "height": 329
+    },
+    {
+      "path": "outfits/cape/hood_lining.png",
+      "width": 373,
+      "height": 218
+    },
+    {
+      "path": "outfits/cape/hood_tie_far.png",
+      "width": 76,
+      "height": 164
+    },
+    {
+      "path": "outfits/cape/hood_tie_near.png",
+      "width": 82,
+      "height": 160
+    },
+    {
+      "path": "outfits/cape/leg_back.png",
+      "width": 113,
+      "height": 271
+    },
+    {
+      "path": "outfits/cape/leg_front.png",
+      "width": 110,
+      "height": 265
+    },
+    {
+      "path": "outfits/cape/scarf_neck.png",
+      "width": 186,
+      "height": 116
+    },
+    {
+      "path": "outfits/cape/scarf_tail_back.png",
+      "width": 97,
+      "height": 104
+    },
+    {
+      "path": "outfits/cape/scarf_tail_front.png",
+      "width": 137,
+      "height": 182
+    },
+    {
+      "path": "outfits/cape/skirt.png",
+      "width": 317,
+      "height": 196
+    },
+    {
+      "path": "outfits/cape/skirt_sit.png",
+      "width": 422,
+      "height": 180
+    },
+    {
+      "path": "outfits/cape/spout.png",
+      "width": 137,
+      "height": 115
+    },
+    {
+      "path": "outfits/crew/arm_far.png",
+      "width": 86,
+      "height": 119
+    },
+    {
+      "path": "outfits/crew/arm_near.png",
+      "width": 113,
+      "height": 169
+    },
+    {
+      "path": "outfits/crew/bow_near.png",
+      "width": 80,
+      "height": 71
+    },
+    {
+      "path": "outfits/crew/headset.png",
+      "width": 152,
+      "height": 96
+    },
+    {
+      "path": "outfits/crew/leg_back.png",
+      "width": 117,
+      "height": 253
+    },
+    {
+      "path": "outfits/crew/leg_front.png",
+      "width": 100,
+      "height": 247
+    },
+    {
+      "path": "outfits/crew/pony_bow.png",
+      "width": 133,
+      "height": 116
+    },
+    {
+      "path": "outfits/crew/skirt_shadow.png",
+      "width": 305,
+      "height": 176
+    },
+    {
+      "path": "outfits/crew/torso_up.png",
+      "width": 132,
+      "height": 139
+    },
+    {
+      "path": "outfits/crew/visor.png",
+      "width": 348,
+      "height": 225
+    },
+    {
+      "path": "schemes/chatgpt/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/chatgpt/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/chatgpt/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/chatgpt/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/chatgpt/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/chatgpt/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/chatgpt/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/chatgpt/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/chatgpt/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/chatgpt/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/chatgpt/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/chatgpt/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/chatgpt/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/chatgpt/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/chatgpt/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/chatgpt/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/chatgpt/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/chatgpt/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/chatgpt/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/chatgpt/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/chatgpt/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/chatgpt/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/chatgpt/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/chatgpt/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/chatgpt/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/chatgpt/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/chatgpt/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/chatgpt/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/chatgpt/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/chatgpt/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/chatgpt/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/chatgpt/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/chatgpt/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/chatgpt/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/chatgpt/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/chatgpt/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/chatgpt/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/chatgpt/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/chatgpt/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/chatgpt/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/chatgpt/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/chatgpt/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/chatgpt/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/chatgpt/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/chatgpt/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/chatgpt/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/chatgpt/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/chatgpt/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/chatgpt/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/chatgpt/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/claude/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/claude/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/claude/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/claude/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/claude/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/claude/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/claude/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/claude/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/claude/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/claude/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/claude/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/claude/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/claude/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/claude/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/claude/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/claude/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/claude/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/claude/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/claude/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/claude/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/claude/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/claude/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/claude/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/claude/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/claude/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/claude/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/claude/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/claude/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/claude/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/claude/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/claude/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/claude/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/claude/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/claude/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/claude/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/claude/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/claude/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/claude/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/claude/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/claude/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/claude/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/claude/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/claude/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/claude/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/claude/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/claude/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/claude/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/claude/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/claude/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/claude/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/claude/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/claude/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/claude/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/claude/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/claude/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/gemini/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/gemini/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/gemini/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/gemini/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/gemini/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/gemini/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/gemini/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/gemini/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/gemini/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/gemini/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/gemini/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/gemini/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/gemini/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/gemini/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/gemini/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/gemini/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/gemini/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/gemini/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/gemini/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/gemini/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/gemini/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/gemini/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/gemini/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/gemini/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/gemini/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/gemini/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/gemini/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/gemini/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/gemini/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/gemini/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/gemini/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/gemini/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/gemini/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/gemini/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/gemini/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/gemini/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/gemini/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/gemini/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/gemini/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/gemini/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/gemini/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/gemini/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/gemini/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/gemini/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/gemini/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/gemini/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/gemini/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/gemini/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/gemini/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/gemini/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/gemini/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/gemini/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/gemini/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/gemini/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/gemini/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/harness/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/harness/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/harness/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/harness/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/harness/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/harness/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/harness/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/harness/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/harness/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/harness/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/harness/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/harness/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/harness/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/harness/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/harness/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/harness/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/harness/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/harness/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/harness/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/harness/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/harness/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/harness/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/harness/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/harness/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/harness/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/harness/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/harness/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/harness/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/harness/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/harness/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/harness/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/harness/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/harness/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/harness/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/harness/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/harness/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/harness/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/harness/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/harness/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/harness/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/harness/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/harness/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/harness/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/harness/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/harness/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/harness/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/harness/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/harness/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/harness/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/harness/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/harness/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/harness/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/harness/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/harness/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/harness/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/kimi/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/kimi/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/kimi/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/kimi/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/kimi/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/kimi/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/kimi/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/kimi/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/kimi/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/kimi/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/kimi/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/kimi/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/kimi/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/kimi/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/kimi/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/kimi/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/kimi/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/kimi/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/kimi/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/kimi/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/kimi/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/kimi/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/kimi/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/kimi/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/kimi/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/kimi/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/kimi/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/kimi/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/kimi/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/kimi/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/kimi/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/kimi/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/kimi/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/kimi/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/kimi/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/kimi/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/kimi/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/kimi/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/kimi/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/kimi/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/kimi/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/kimi/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/kimi/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/kimi/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/kimi/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/kimi/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/kimi/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/kimi/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/kimi/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/kimi/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/kimi/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/kimi/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/kimi/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/kimi/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/kimi/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/minimax/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/minimax/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/minimax/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/minimax/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/minimax/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/minimax/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/minimax/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/minimax/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/minimax/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/minimax/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/minimax/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/minimax/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/minimax/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/minimax/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/minimax/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/minimax/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/minimax/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/minimax/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/minimax/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/minimax/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/minimax/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/minimax/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/minimax/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/minimax/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/minimax/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/minimax/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/minimax/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/minimax/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/minimax/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/minimax/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/minimax/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/minimax/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/minimax/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/minimax/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/minimax/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/minimax/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/minimax/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/minimax/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/minimax/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/minimax/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/minimax/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/minimax/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/minimax/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/minimax/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/minimax/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/minimax/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/minimax/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/minimax/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/minimax/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/minimax/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/minimax/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/minimax/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/minimax/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/minimax/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/minimax/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "schemes/qwen/feat/dizzy_eyeL.png",
+      "width": 133,
+      "height": 126
+    },
+    {
+      "path": "schemes/qwen/feat/dizzy_eyeR.png",
+      "width": 94,
+      "height": 124
+    },
+    {
+      "path": "schemes/qwen/feat/dizzy_mouth.png",
+      "width": 71,
+      "height": 18
+    },
+    {
+      "path": "schemes/qwen/feat/drag_eyeL.png",
+      "width": 108,
+      "height": 101
+    },
+    {
+      "path": "schemes/qwen/feat/drag_eyeR.png",
+      "width": 80,
+      "height": 96
+    },
+    {
+      "path": "schemes/qwen/feat/drag_mouth.png",
+      "width": 57,
+      "height": 19
+    },
+    {
+      "path": "schemes/qwen/feat/eyeL_ball.png",
+      "width": 125,
+      "height": 118
+    },
+    {
+      "path": "schemes/qwen/feat/eyeL_iris.png",
+      "width": 96,
+      "height": 119
+    },
+    {
+      "path": "schemes/qwen/feat/eyeL_lash.png",
+      "width": 165,
+      "height": 106
+    },
+    {
+      "path": "schemes/qwen/feat/eyeR_ball.png",
+      "width": 67,
+      "height": 110
+    },
+    {
+      "path": "schemes/qwen/feat/eyeR_iris.png",
+      "width": 52,
+      "height": 108
+    },
+    {
+      "path": "schemes/qwen/feat/eyeR_lash.png",
+      "width": 86,
+      "height": 84
+    },
+    {
+      "path": "schemes/qwen/feat/happy_eyeL.png",
+      "width": 145,
+      "height": 105
+    },
+    {
+      "path": "schemes/qwen/feat/happy_eyeR.png",
+      "width": 85,
+      "height": 95
+    },
+    {
+      "path": "schemes/qwen/feat/happy_mouth.png",
+      "width": 57,
+      "height": 43
+    },
+    {
+      "path": "schemes/qwen/feat/love_eyeL.png",
+      "width": 167,
+      "height": 169
+    },
+    {
+      "path": "schemes/qwen/feat/love_eyeR.png",
+      "width": 89,
+      "height": 160
+    },
+    {
+      "path": "schemes/qwen/feat/love_mouth.png",
+      "width": 62,
+      "height": 44
+    },
+    {
+      "path": "schemes/qwen/feat/neutral_mouth.png",
+      "width": 15,
+      "height": 11
+    },
+    {
+      "path": "schemes/qwen/feat/sleep_eyeL.png",
+      "width": 139,
+      "height": 49
+    },
+    {
+      "path": "schemes/qwen/feat/sleep_eyeR.png",
+      "width": 85,
+      "height": 45
+    },
+    {
+      "path": "schemes/qwen/feat/sleep_mouth.png",
+      "width": 24,
+      "height": 14
+    },
+    {
+      "path": "schemes/qwen/feat/surprised_eyeL.png",
+      "width": 181,
+      "height": 164
+    },
+    {
+      "path": "schemes/qwen/feat/surprised_eyeR.png",
+      "width": 86,
+      "height": 150
+    },
+    {
+      "path": "schemes/qwen/feat/surprised_mouth.png",
+      "width": 40,
+      "height": 48
+    },
+    {
+      "path": "schemes/qwen/tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "schemes/qwen/tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "schemes/qwen/tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "schemes/qwen/tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "schemes/qwen/tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "schemes/qwen/tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "schemes/qwen/tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "schemes/qwen/tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "schemes/qwen/tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "schemes/qwen/tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "schemes/qwen/tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "schemes/qwen/tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "schemes/qwen/tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "schemes/qwen/tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "schemes/qwen/tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "schemes/qwen/tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "schemes/qwen/tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "schemes/qwen/tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "schemes/qwen/tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "schemes/qwen/tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "schemes/qwen/tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "schemes/qwen/tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "schemes/qwen/tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "schemes/qwen/tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "schemes/qwen/tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "schemes/qwen/tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "schemes/qwen/tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "schemes/qwen/tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "schemes/qwen/tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "schemes/qwen/tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "tex/ahoge.png",
+      "width": 168,
+      "height": 115
+    },
+    {
+      "path": "tex/arm_far.png",
+      "width": 90,
+      "height": 125
+    },
+    {
+      "path": "tex/arm_far_end_front.png",
+      "width": 52,
+      "height": 60
+    },
+    {
+      "path": "tex/arm_near.png",
+      "width": 91,
+      "height": 172
+    },
+    {
+      "path": "tex/bangs.png",
+      "width": 355,
+      "height": 315
+    },
+    {
+      "path": "tex/bow.png",
+      "width": 91,
+      "height": 77
+    },
+    {
+      "path": "tex/brows.png",
+      "width": 184,
+      "height": 29
+    },
+    {
+      "path": "tex/crew_hair_back.png",
+      "width": 361,
+      "height": 334
+    },
+    {
+      "path": "tex/crew_ponytail.png",
+      "width": 281,
+      "height": 542
+    },
+    {
+      "path": "tex/crew_sidelocks.png",
+      "width": 303,
+      "height": 153
+    },
+    {
+      "path": "tex/crew_skirt.png",
+      "width": 305,
+      "height": 150
+    },
+    {
+      "path": "tex/crew_skirt_sit.png",
+      "width": 475,
+      "height": 176
+    },
+    {
+      "path": "tex/eye_creases.png",
+      "width": 140,
+      "height": 31
+    },
+    {
+      "path": "tex/face.png",
+      "width": 239,
+      "height": 259
+    },
+    {
+      "path": "tex/fin_far.png",
+      "width": 122,
+      "height": 124
+    },
+    {
+      "path": "tex/fin_near.png",
+      "width": 189,
+      "height": 135
+    },
+    {
+      "path": "tex/hair_back.png",
+      "width": 455,
+      "height": 548
+    },
+    {
+      "path": "tex/hair_back_curl.png",
+      "width": 130,
+      "height": 151
+    },
+    {
+      "path": "tex/hair_front_left.png",
+      "width": 142,
+      "height": 242
+    },
+    {
+      "path": "tex/hair_front_right.png",
+      "width": 95,
+      "height": 135
+    },
+    {
+      "path": "tex/headdress.png",
+      "width": 362,
+      "height": 228
+    },
+    {
+      "path": "tex/leg_back.png",
+      "width": 127,
+      "height": 267
+    },
+    {
+      "path": "tex/leg_front.png",
+      "width": 138,
+      "height": 274
+    },
+    {
+      "path": "tex/sidelocks.png",
+      "width": 310,
+      "height": 155
+    },
+    {
+      "path": "tex/skirt.png",
+      "width": 310,
+      "height": 193
+    },
+    {
+      "path": "tex/skirt_shadow.png",
+      "width": 310,
+      "height": 219
+    },
+    {
+      "path": "tex/skirt_sit.png",
+      "width": 479,
+      "height": 218
+    },
+    {
+      "path": "tex/tail.png",
+      "width": 262,
+      "height": 128
+    },
+    {
+      "path": "tex/torso_up.png",
+      "width": 154,
+      "height": 147
+    },
+    {
+      "path": "tex/waist_bow_front.png",
+      "width": 94,
+      "height": 104
+    },
+    {
+      "path": "tex/waist_bow_sit_front.png",
+      "width": 125,
+      "height": 91
+    },
+    {
+      "path": "thumbs/cape.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/chatgpt.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/claude.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/crew.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/deepseek.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/gemini.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/harness.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/kimi.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/maid.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/minimax.png",
+      "width": 144,
+      "height": 144
+    },
+    {
+      "path": "thumbs/qwen.png",
+      "width": 144,
+      "height": 144
+    }
+  ]
+}

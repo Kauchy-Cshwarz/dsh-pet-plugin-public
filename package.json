@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-pet",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "公开源码副本：DSH 插件（动作/表情/长期记忆/记忆管理员/窗口与输入），角色贴图已替换为程序生成的纯色占位纹理。",
+  "license": "AGPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kauchy-Cshwarz/dsh-pet-plugin-public.git"
+  },
+  "homepage": "https://github.com/Kauchy-Cshwarz/dsh-pet-plugin-public#readme",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "memory-manager.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "packs",
+    "runtime",
+    "window",
+    "scripts",
+    "demo",
+    "docs"
+  ],
+  "scripts": {
+    "demo": "node scripts/public-demo.mjs",
+    "demo:memory": "node scripts/public-demo.mjs",
+    "demo:render": "node demo/render-server.mjs",
+    "smoke": "node scripts/public-smoke.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>桌面智能体 · 动作渲染 demo</title>
+  <style>
+    :root { color-scheme: light; font: 14px/1.6 "Microsoft YaHei", system-ui, sans-serif; }
+    body { margin: 0; background: #f4f6fb; color: #1d2333; }
+    main { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    p { margin: 0 0 16px; color: #4b556b; }
+    .wrap { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+    .stage { background: #fff; border: 1px solid #d9e0f2; border-radius: 14px; padding: 8px; box-shadow: 0 8px 30px rgba(40, 58, 120, .08); }
+    iframe { display: block; width: 380px; height: 410px; border: 0; border-radius: 10px; background: #fff; }
+    .panel { flex: 1; min-width: 280px; background: #fff; border: 1px solid #d9e0f2; border-radius: 14px; padding: 16px 18px; }
+    .panel h2 { margin: 0 0 8px; font-size: 15px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+    button { border: 1px solid #c8d2ee; background: #f7f9ff; color: #25335c; border-radius: 9px; padding: 7px 12px; cursor: pointer; font: inherit; }
+    button:hover { background: #e9efff; border-color: #9fb2ea; }
+    button:active { transform: translateY(1px); }
+    code, pre { background: #f1f4fb; border-radius: 7px; }
+    code { padding: 1px 5px; }
+    pre { padding: 10px 12px; overflow: auto; font-size: 12px; line-height: 1.5; }
+    .note { color: #6b748a; font-size: 12px; margin-top: 14px; }
+    a { color: #3157c9; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>桌面智能体 · 动作渲染 demo</h1>
+  <p>公开副本使用<strong>程序生成的纯色占位纹理</strong>，不包含原角色贴图；动作由真实 <code>window/pet.html</code> → <code>runtime/pet-core.js</code> 队列驱动，经真实 SSE cue 触发。</p>
+  <div class="wrap">
+    <div class="stage"><iframe id="pet" src="/pets/pet.html" title="桌面智能体角色页"></iframe></div>
+    <div class="panel">
+      <h2>发送真实 cue</h2>
+      <div class="row">
+        <button data-kind="motion" data-word="jump">跳</button>
+        <button data-kind="motion" data-word="wave">招手</button>
+        <button data-kind="motion" data-word="spin">转圈</button>
+        <button data-kind="motion" data-word="sit">坐下</button>
+        <button data-kind="motion" data-word="stand">站起</button>
+      </div>
+      <div class="row">
+        <button data-kind="expression" data-word="happy">开心</button>
+        <button data-kind="expression" data-word="angry">生气</button>
+        <button data-kind="expression" data-word="surprised">惊讶</button>
+        <button data-kind="expression" data-word="sleepy">犯困</button>
+      </div>
+      <p>按钮会把下面这种 cue 通过 <code>POST /__cue</code> 广播给角色页：</p>
+      <pre id="last">（还没发送）</pre>
+      <p class="note">静态检查：<code>GET /__state</code>；纯角色页：<a href="/pets/pet.html" target="_blank">/pets/pet.html</a>。这是公开副本的本地演示壳，不是 Electron 桌面窗口；后者的鼠标租约、托盘和面板不在本 demo 范围。</p>
+    </div>
+  </div>
+</main>
+<script>
+  const log = document.getElementById('last')
+  for (const btn of document.querySelectorAll('button[data-word]')) {
+    btn.addEventListener('click', async () => {
+      const cue = { t: 'do', word: btn.dataset.word, kind: btn.dataset.kind, batch: `demo-${btn.dataset.word}-${Date.now()}` }
+      log.textContent = JSON.stringify(cue, null, 2)
+      try {
+        const res = await fetch('/__cue', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(cue) })
+        const data = await res.json()
+        log.textContent += `\n→ ${JSON.stringify(data)}`
+      } catch (err) {
+        log.textContent += `\n→ 发送失败：${String(err)}`
+      }
+    })
+  }
+</script>
+</body>
+</html>
