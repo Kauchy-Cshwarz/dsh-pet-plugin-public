@@ -1,0 +1,6 @@
+# 文本统一用 LF，避免 Windows 检出把 Markdown/源文件变成 CRLF 后影响提示词长度与 diff。
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

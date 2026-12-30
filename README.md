@@ -157,7 +157,7 @@ npm run demo:render
 | 真实窗口页渲染 | 无头 Edge + CDP，真实 `window/pet.html` + `runtime/pet-core.js` + whale figure | 11/11 断言通过；WebGL `gl=true, lost=false`；0 PNG 请求；0 失败请求；0 console error；`jump`/`wave` 均进入真实 `core-actq-start` |
 | 动作变化 | 像素对比 | jump：82,883 px（13.3%）变化，`mode=air`，包围盒 y 480→347；wave：34,401 px（5.5%）变化，`pulse=wave` |
 | 源码语法 | `node --check`（全部 JS/MJS/CJS，除 packs 浏览器模块） | 全部通过 |
-| 干净目录复测 | 复制 export 到全新目录后 `npm run smoke` + 渲染 demo 启动 + 真实窗口页复跑 | 87 个文件、1.48 MB；smoke 退出 0；demo 端点 200；渲染 11/11 断言通过；见 [docs/VERIFICATION.md](docs/VERIFICATION.md) |
+| 干净目录复测 | 复制 export 到全新目录后 `npm run smoke` + 渲染 demo 启动 + 真实窗口页复跑 | 88 个文件、1.47 MB；smoke 退出 0；demo 端点 200；渲染 11/11 断言通过；见 [docs/VERIFICATION.md](docs/VERIFICATION.md) |
 
 **原项目记录、本次未复跑：** 原仓库的 `check` 四组（结构/文档/生成/冒烟）曾记录 42 个编号组、1,055 条通过；其中 1,055 是冒烟输出条数，不是严格用例数，且冒烟不替代真机。本公开副本移除了旧 `scripts/smoke*` 和内部检查器，因此没有复跑这组数字，README 只作为原项目历史记录引用。
 
